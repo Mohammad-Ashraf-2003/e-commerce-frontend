@@ -1,0 +1,98 @@
+.settingsPage {
+  padding: 47px 130px 72px;
+  min-height: 905px;
+}
+
+.settingsTitle {
+  height: 77px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 41px;
+  line-height: 52px;
+  color: #000000;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #757575;
+}
+
+.settingsContent {
+  display: flex;
+  gap: 182px;
+}
+
+.settingsSidebar {
+  gap: 26px;
+  padding-top: 47px;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+}
+
+.settingsSidebar nav {
+  cursor: pointer;
+}
+
+.activeSidebarLink {
+  font-weight: 900;
+  color: #000000;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .settingsPage {
+    padding: 40px 60px 60px;
+    min-height: auto;
+  }
+
+  .settingsSidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .settingsContent {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .settingsPage {
+    padding: 32px 24px 50px;
+    min-height: auto;
+  }
+
+  .settingsTitle {
+    height: auto;
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .settingsSidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .settingsContent {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 414px) {
+  .settingsPage {
+    padding: 28px 16px 40px;
+  }
+
+  .settingsTitle {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .settingsSidebar {
+    font-size: 15px;
+    gap: 14px;
+  }
+}

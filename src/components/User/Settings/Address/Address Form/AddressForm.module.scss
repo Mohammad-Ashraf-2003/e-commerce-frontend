@@ -1,0 +1,110 @@
+.addressForm {
+  width: 100%;
+}
+
+.addressFormFields {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 543px;
+  gap: 26px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.formInput {
+  width: 100%;
+  min-height: 46px;
+  box-sizing: border-box;
+  padding: 11px 21px 12px;
+  background: #ffffff;
+  border: 1px solid #cacaca;
+  border-radius: 9px;
+  outline: none;
+}
+
+.formInput:focus {
+  border-color: #5a6afa;
+}
+
+.submitAddressButton {
+  width: 100%;
+  box-sizing: border-box;
+  background: #5a6afa;
+  border: 1px solid #cacaca;
+  border-radius: 9px;
+  padding: 17px 0;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 20px;
+  color: #ffffff;
+  cursor: pointer;
+
+  &:hover {
+    background: #0a20e7;
+  }
+}
+
+.errorMessage {
+  color: red;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .addressForm {
+    min-height: auto;
+    padding: 35px 40px;
+  }
+
+  .addressFormFields {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .addressForm {
+    padding: 28px 24px;
+    border-radius: 16px;
+  }
+
+  .addressFormFields {
+    width: 100%;
+    max-width: 100%;
+    gap: 22px;
+  }
+
+  .formInput {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+
+  .submitAddressButton {
+    padding: 16px 0;
+  }
+}
+
+@media (max-width: 414px) {
+  .addressForm {
+    padding: 24px 16px;
+  }
+
+  .addressFormFields {
+    gap: 20px;
+  }
+
+  .formInput {
+    padding: 10px 14px;
+  }
+
+  .submitAddressButton {
+    padding: 15px 0;
+  }
+}

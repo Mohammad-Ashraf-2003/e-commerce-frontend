@@ -1,0 +1,19 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Outfit";
+  font-family: "Inter";
+}
+
+p {
+  margin: 0;
+}
+
+body {
+  background-color: #ffffff;
+  color: #213547;
+  line-height: 1.5;
+}
